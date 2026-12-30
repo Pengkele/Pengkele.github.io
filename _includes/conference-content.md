@@ -26,10 +26,10 @@ One oral presentation and three poster presentations. **Conference service:** Se
 
 ### ICBBE 2026
 
-ICBBE accepted our [Epilepsy Deep Dynamics paper]({{ '/publication/2026-icbbe-epilepsy-deep-dynamics/' | relative_url }}) and the following poster abstract.
+ICBBE accepted our [Epilepsy Deep Dynamics paper]({{ '/publication/2026-icbbe-epilepsy-deep-dynamics/' | relative_url }}) and selected our Virtual Planar Gradiometer (VPG) abstract for oral presentation.
 
 <article class="publication-item archive__item">
-<p class="publication-type">ICBBE 2026 · Poster Presentation</p>
+<p class="publication-type">ICBBE 2026 · Oral Presentation · Abstract</p>
 <h3>Virtual Planar Gradiometer for Source Reconstruction under Near-Field Interference in Optically Pumped Magnetometer-based magnetoencephalography</h3>
 </article>
 

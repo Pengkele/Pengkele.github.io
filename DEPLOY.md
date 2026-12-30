@@ -9,7 +9,7 @@ This site uses the original Academic Pages default theme, typography, navigation
 - Two published meeting abstracts: Neuro-Oncology NCOG-04 (2026) and AES 2.489 (2024).
 - Current peer reviewer for BMC Public Health, as reported by Yuming Peng.
 - BIOMAG 2026: three posters and one oral presentation, with all four titles and Yuming Peng's Session Chair role.
-- ICBBE 2026 has an accepted paper on Epilepsy Deep Dynamics (awaiting publication) and a separate accepted poster abstract on virtual planar gradiometry.
+- ICBBE 2026 accepted the Epilepsy Deep Dynamics paper (awaiting publication) and selected the separate Virtual Planar Gradiometer (VPG) abstract for oral presentation.
 - Work experience, education, research, awards, and technical skills based on the supplied CV.
 
 BIOMAG and ICBBE titles, presentation formats, and the chair role were supplied directly by Yuming Peng. Titles retain the supplied wording. Author lists for these five contributions can be added when available. Two Scholar records currently link to their Scholar details because a DOI was unavailable.
