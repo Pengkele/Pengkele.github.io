@@ -1,0 +1,11 @@
+---
+layout: single
+---
+{% assign paper = site.data.publications | where: "url", page.permalink | first %}
+<p class="publication-authors">{{ paper.authors_html }}</p>
+<p class="publication-venue"><em>{{ paper.venue }}</em> · {{ paper.label }} · {{ paper.status }}{% if paper.details != empty %} · {{ paper.details }}{% endif %}</p>
+{% if paper.doi != empty %}<p>DOI {{ paper.doi }}</p>{% endif %}
+
+{{ content }}
+
+<p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>

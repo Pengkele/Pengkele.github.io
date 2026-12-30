@@ -19,6 +19,17 @@ I serve as a peer reviewer for *BMC Public Health*.
 
 You can find my [publications]({{ '/publications/' | relative_url }}), [professional experience]({{ '/experience/' | relative_url }}), [conference contributions]({{ '/conferences/' | relative_url }}), and [curriculum vitae]({{ '/cv/' | relative_url }}) on this website.
 
+{% assign forthcoming = site.data.publications | where: "category", "manuscripts" | where_exp: "paper", "paper.status" %}
+{% if forthcoming.size > 0 %}
+## Forthcoming journal articles
+
+<ul>
+{% for paper in forthcoming %}
+  <li><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a> · <em>{{ paper.venue }}</em> · {{ paper.status }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+
 ## Selected publications
 
 {% include publication-list.html selected=true %}

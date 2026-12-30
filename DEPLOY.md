@@ -5,6 +5,7 @@ This site uses the original Academic Pages default theme, typography, navigation
 ## Content
 
 - 15 papers from the complete Google Scholar profile: 13 journal articles and 2 conference papers.
+- Three forthcoming journal publications in MedComm, General Psychiatry and Bioengineering. Their status is shown separately from published papers.
 - Two published meeting abstracts: Neuro-Oncology NCOG-04 (2026) and AES 2.489 (2024).
 - Current peer reviewer for BMC Public Health, as reported by Yuming Peng.
 - BIOMAG 2026: three posters and one oral presentation, with all four titles and Yuming Peng's Session Chair role.
@@ -23,12 +24,15 @@ BIOMAG and ICBBE titles, presentation formats, and the chair role were supplied 
 | Education | `_includes/education-content.md` |
 | Conference acceptances and published abstracts | `_includes/conference-content.md` |
 | Paper list shared by Publications and CV | `_data/publications.json` |
-| Individual paper pages | `_publications/` |
+| Published paper pages | `_publications/` |
+| Forthcoming journal articles | `_pages/<slug>.md` and `_layouts/forthcoming.html` |
 | ICBBE 2026 paper awaiting publication | `_pages/2026-icbbe-epilepsy-deep-dynamics.md` |
 | Downloadable bibliography | `files/yuming-peng-publications.bib` |
 | Visual styling | `assets/css/personal.css` |
 
 After changing a paper, keep its JSON entry, individual page, and BibTeX entry consistent. The one-time content generator is outside this repository; do not rerun it after making manual changes unless those changes are also incorporated into the generator.
+
+Forthcoming journal entries have a `status`, no publication year, and an internal `url` matching the detail page's permalink. The homepage lists them automatically. Once a paper appears online, replace the status with its publication year and date, update the journal details and BibTeX, and use the verified DOI link. Keep the original permalink when moving the detail page to `_publications/`.
 
 ## Build locally
 

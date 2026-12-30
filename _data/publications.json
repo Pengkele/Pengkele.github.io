@@ -1,5 +1,65 @@
 [
   {
+    "title": "Multilevel disruption of working memory processing in patients with glioma: an OPM-MEG study",
+    "doi": "10.1002/mco2.71322",
+    "slug": "medcomm-glioma-working-memory",
+    "authors_html": "Co-author <strong>Yuming Peng</strong> · Corresponding author Yang Zhang",
+    "venue": "MedComm",
+    "label": "Original article",
+    "status": "In production",
+    "details": "Open access",
+    "url": "/publication/medcomm-glioma-working-memory/",
+    "category": "manuscripts",
+    "selected": false
+  },
+  {
+    "title": "Magnetoencephalography-based neural oscillations and functional networks underlying working-memory in older adults with amyloid-β deposition",
+    "doi": "10.1002/gps3.70093",
+    "slug": "general-psychiatry-amyloid-working-memory",
+    "authors": [
+      "Xiaowen Zhou",
+      "Yixiang Zhang",
+      "Yuming Peng",
+      "Jie Wang",
+      "Shumeng Yan",
+      "Qianhua Zhao",
+      "Ding Ding",
+      "Ming Ding"
+    ],
+    "venue": "General Psychiatry",
+    "label": "Letter",
+    "status": "In production",
+    "details": "Open access",
+    "url": "/publication/general-psychiatry-amyloid-working-memory/",
+    "authors_html": "Xiaowen Zhou, Yixiang Zhang, <strong>Yuming Peng</strong>, Jie Wang, Shumeng Yan, Qianhua Zhao, Ding Ding, Ming Ding",
+    "category": "manuscripts",
+    "first": false,
+    "cofirst": false,
+    "selected": false
+  },
+  {
+    "title": "Opportunities and Challenges of Wearable MEG for Noninvasive Brain–Computer Interfaces: A Review",
+    "doi": "",
+    "slug": "bioengineering-wearable-meg-bci",
+    "authors": [
+      "Yifu Cao",
+      "Haonan Zhang",
+      "Bing Yan",
+      "Yuming Peng",
+      "Ming Ding"
+    ],
+    "venue": "Bioengineering",
+    "label": "Review",
+    "status": "Accepted 24 December 2026",
+    "details": "",
+    "url": "/publication/bioengineering-wearable-meg-bci/",
+    "authors_html": "Yifu Cao, Haonan Zhang, Bing Yan, <strong>Yuming Peng</strong>, Ming Ding",
+    "category": "manuscripts",
+    "first": false,
+    "cofirst": false,
+    "selected": false
+  },
+  {
     "title": "Source-sink network priors guide Epilepsy Deep Dynamics for identifying pathological channels from interictal iEEG",
     "doi": "",
     "url": "/publication/2026-icbbe-epilepsy-deep-dynamics/",
